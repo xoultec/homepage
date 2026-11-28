@@ -7,10 +7,13 @@
 // se guarda nada en el navegador, así que no hace falta aviso de cookies. Tampoco se
 // identifica a nadie ni se mandan datos de formularios (autocapture solo de clics).
 //
-// Sin NEXT_PUBLIC_POSTHOG_KEY no carga nada (por ejemplo en local).
+// La clave phc_ del proyecto es pública por diseño (va en el navegador de cada visitante),
+// por eso vive aquí y no en Vercel. Solo carga en producción, para no contar visitas locales.
 import Script from 'next/script'
 
-const KEY = process.env.NEXT_PUBLIC_POSTHOG_KEY
+const KEY =
+  process.env.NEXT_PUBLIC_POSTHOG_KEY ||
+  (process.env.NODE_ENV === 'production' ? 'phc_sGor7oBrUviDoFdkAbuiDjyhvEopcJkAGagWKeoUDmYr' : '')
 const HOST = process.env.NEXT_PUBLIC_POSTHOG_HOST || 'https://us.i.posthog.com'
 
 export function PostHogAnalytics() {
