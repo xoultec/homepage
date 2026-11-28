@@ -34,7 +34,7 @@ export default function PoliticaProteccionDatosPage() {
                 </a>
               </div>
               <p className="text-gray-400 text-xs mt-5">
-                {t('Última actualización: 01 de enero de 2025', 'Last updated: January 1, 2025')}
+                {t('Última actualización: 28 de noviembre de 2026', 'Last updated: November 28, 2026')}
               </p>
             </div>
 
@@ -134,6 +134,13 @@ export default function PoliticaProteccionDatosPage() {
               <li>{t('Información técnica (dirección IP, navegador, uso de la página web).', 'Technical information (IP address, browser, website usage).')}</li>
               <li>{t('Información necesaria para la prestación de nuestros servicios.', 'Information necessary for the provision of our services.')}</li>
             </ul>
+            <p className="mt-3">
+              <strong>{t('Medición de visitas:', 'Visit measurement:')}</strong>{' '}
+              {t(
+                'para mejorar este sitio medimos de forma anónima las páginas visitadas y los clics en enlaces y botones, con Vercel Analytics y PostHog. No usamos cookies para esto ni guardamos nada en su navegador, no le identificamos personalmente, no leemos lo que escribe en los formularios y no grabamos su sesión.',
+                'to improve this site we anonymously measure the pages visited and clicks on links and buttons, using Vercel Analytics and PostHog. We do not use cookies for this or store anything in your browser, we do not identify you personally, we do not read what you type in forms, and we do not record your session.'
+              )}
+            </p>
 
             <h2 className="text-2xl font-bold text-dark mt-8 mb-4">
               {t('3. Finalidad del Tratamiento', '3. Purpose of Processing')}
