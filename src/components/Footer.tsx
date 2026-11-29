@@ -65,6 +65,12 @@ export function Footer() {
               {t('Alcance del soporte de PVenta', 'PVenta support scope')}
             </Link>
           </p>
+          <p>
+            {t(
+              'XoulTec, LLC (EE.UU.) · XoulTec, EIRL (República Dominicana), empresa del Grupo XoulTec',
+              'XoulTec, LLC (USA) · XoulTec, EIRL (Dominican Republic), a XoulTec Group company'
+            )}
+          </p>
           <p>&copy; {new Date().getFullYear()} XoulTec. {t('Todos los derechos reservados.', 'All rights reserved.')}</p>
         </div>
       </div>
