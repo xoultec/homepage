@@ -6,6 +6,7 @@ import { Footer } from '~/components/Footer'
 import { ChatWidget } from '~/components/ChatWidget'
 import { FloatingRatings } from '~/components/CustomerRatings'
 import { Analytics } from '@vercel/analytics/next'
+import { PostHogAnalytics } from '~/components/PostHogAnalytics'
 import { SITE_URL } from '~/lib/site'
 import '~/styles.css'
 
@@ -57,6 +58,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <FloatingRatings />
           <ChatWidget />
           <Analytics />
+          <PostHogAnalytics />
         </Providers>
       </body>
     </html>

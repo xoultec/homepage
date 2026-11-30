@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.41.0] - 2026-11-30
+- feat(analytics): medición anónima de visitas con PostHog, sin cookies, solo en producción.
+- docs(privacidad): la política de protección de datos explica la medición anónima (Vercel Analytics y PostHog).
+- feat(footer): el pie muestra XoulTec, LLC y XoulTec, EIRL como empresas del Grupo XoulTec.
+- feat(ecf): la homologación sin costo para clientes nuevos vale hasta el 31 de diciembre de 2026, en la página de Facturación Electrónica y en el chat.
+
 ## [1.40.0] - 2026-11-24
 - feat(footer): el pie de página enlaza a Instagram @xoultec y al canal de WhatsApp "XoulTec – Facturación y Ventas".
 
