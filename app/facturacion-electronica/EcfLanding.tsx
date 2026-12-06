@@ -56,15 +56,14 @@ const ecfFeatures: Feature[] = [
     // Esta tarjeta salió un rato: repetía el cintillo del hero palabra por palabra.
     // Vuelve porque el cintillo pasó a ser el Agente de Marketing, así que ya no hay
     // duplicado — y la promesa de que el trámite lo hacemos nosotros no se puede perder.
-    // 24-nov-2026 (Rubén): la homologación sin costo pasa a ser el gancho de la campaña de
-    // marketing, así que la tarjeta lo dice con la misma frase que los correos. Solo para clientes
-    // nuevos: los acuerdos de homologación ya pactados con clientes actuales se mantienen. Antes (ago-2026)
-    // se evitaba "sin costo"; esa decisión quedó reemplazada. 30-nov-2026 (Rubén): la oferta cierra el 31-dic-2026.
+    // 24-nov-2026 se anunció la homologación sin costo para clientes nuevos (oferta hasta el 31-dic).
+    // 6-dic-2026 (Rubén): la oferta se retira del sitio; la tarjeta vuelve a vender que el trámite
+    // lo hacemos nosotros, sin hablar de precio.
     icon: 'Award',
     titleEs: 'Te dejamos listo ante la DGII',
     titleEn: 'We get you ready with DGII',
-    descEs: 'Para clientes nuevos, la homologación ante la DGII como emisor de e-CF no tiene costo con XoulTec si inicias hasta el 31 de diciembre de 2026. Hacemos el trámite completo por ti; tú solo gestionas tu firma digital.',
-    descEn: 'For new customers, certification with DGII as an e-CF issuer has no cost with XoulTec if you start by December 31, 2026. We do the whole process for you; you only manage your digital signature.',
+    descEs: 'Hacemos el trámite completo por ti. Tú solo gestionas tu firma digital.',
+    descEn: 'We do the whole process for you. You only manage your digital signature.',
     highlight: true,
   },
   {

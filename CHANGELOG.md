@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.41.1] - 2026-12-06
+- fix(ecf): se retira la oferta de homologación e-CF sin costo de la página de Facturación Electrónica y del chat; la tarjeta vuelve a decir que hacemos el trámite completo.
+
 ## [1.41.0] - 2026-11-30
 - feat(analytics): medición anónima de visitas con PostHog, sin cookies, solo en producción.
 - docs(privacidad): la política de protección de datos explica la medición anónima (Vercel Analytics y PostHog).
