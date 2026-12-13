@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect } from 'react'
+import Link from 'next/link'
 import { Check, ClipboardList, MessageCircle, ShieldCheck, FilePlus2, Send, QrCode, Award, Smartphone, Bell, Activity, Megaphone, Headset, Tag, Globe } from 'lucide-react'
 import { useLanguage } from '~/lib/i18n'
 import type { Feature } from '~/lib/products'
@@ -106,7 +107,12 @@ function ComparisonRow({
   )
 }
 
-export function EcfLanding() {
+// `variant="home"`: la portada muestra el hero, la franja y el formulario, y en lugar de
+// las secciones de fondo (Agente, planes, qué incluye, comparación, e-CF) un bloque corto
+// con enlaces. Antes la portada y /facturacion-electronica eran la misma página entera y
+// Google veía dos URLs con el mismo contenido (SEO, 13-dic-2026). El detalle vive solo en
+// /facturacion-electronica.
+export function EcfLanding({ variant = 'full' }: { variant?: 'full' | 'home' }) {
   const { t, lang, toggleLanguage } = useLanguage()
 
   // Mensaje que llega ya escrito al abrir WhatsApp desde la franja.
@@ -285,6 +291,12 @@ export function EcfLanding() {
           </span>
         </a>
 
+        {variant === 'home' && <HomeLinks />}
+        {/* La garantía de soporte se queda en la portada (1.42.x): en la variante completa va
+            debajo de los precios, que la portada ya no muestra. */}
+        {variant === 'home' && <SupportGuarantee />}
+
+        {variant === 'full' && (<>
         {/* Agente de Marketing — la punta de lanza (Rubén, 23-ago-2026): es lo que
             diferencia a PVenta de cualquier ERP y no aparecía en esta página.
             Cada afirmación de aquí está verificada contra pventa-repo:
@@ -776,6 +788,8 @@ export function EcfLanding() {
           </div>
         </section>
 
+        </>)}
+
         {/* Lead form.
             El botón decía "Quiero cumplir con e-CF", del enfoque anterior: chocaba con el
             botón del hero y con el título de este mismo formulario, que dicen "Solicita
@@ -794,5 +808,46 @@ export function EcfLanding() {
         </section>
       </div>
     </>
+  )
+}
+
+// Bloque de la portada que reemplaza las secciones de fondo: resume y enlaza con texto
+// descriptivo (el texto del enlace es lo que Google lee de la página destino).
+function HomeLinks() {
+  const { t } = useLanguage()
+  const links: [string, string, string, string, string][] = [
+    ['/facturacion-electronica',
+      'Facturación electrónica e-CF con PVenta', 'E-invoicing (e-CF) with PVenta',
+      'Planes, qué incluye el ERP, el Agente de Marketing y cómo emitimos sus e-CF ante la DGII.',
+      'Plans, what the ERP includes, the Marketing Agent and how we issue your e-CF to the DGII.'],
+    ['/productos/pventa',
+      'PVenta: sistema ERP de cotizaciones, ventas e inventario', 'PVenta: quotes, sales and inventory ERP',
+      'Ciclo completo desde la cotización hasta la factura, con pagos integrados y app móvil para Android e iOS.',
+      'The full cycle from quote to invoice, with integrated payments and a mobile app for Android and iOS.'],
+    ['/nomina',
+      'Sistema de nómina para República Dominicana y Estados Unidos', 'Payroll system for the Dominican Republic and the United States',
+      'Cálculo automático de ISR, TSS e INFOTEP en RD; Federal, State y FICA en Estados Unidos.',
+      'Automatic ISR, TSS and INFOTEP in the DR; Federal, State and FICA in the United States.'],
+    ['/servicios',
+      'Soporte técnico remoto', 'Remote tech support',
+      'Resolvemos a distancia lo que pasa en su PC, su red o su consola.',
+      'We fix what is going on with your PC, network or console remotely.'],
+  ]
+  return (
+    <section aria-labelledby="home-links-title">
+      <h2 id="home-links-title" className="text-2xl font-bold text-dark mb-4 text-center">
+        {t('Conozca más', 'Learn more')}
+      </h2>
+      <ul className="grid gap-3 sm:grid-cols-2">
+        {links.map(([href, es, en, des, den]) => (
+          <li key={href}>
+            <Link href={href} className="block h-full rounded-2xl border border-gray-200 bg-white px-5 py-4 hover:border-primary hover:shadow-sm transition">
+              <span className="font-semibold text-primary underline underline-offset-2">{t(es, en)}</span>
+              <span className="block text-sm text-gray-600 mt-1">{t(des, den)}</span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </section>
   )
 }

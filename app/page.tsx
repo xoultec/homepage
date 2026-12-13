@@ -13,10 +13,12 @@ export const metadata: Metadata = {
 const organization = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
+  '@id': `${SITE_URL}/#organization`,
   name: 'XoulTec',
   url: SITE_URL,
   logo: `${SITE_URL}/icon-512.png`,
   email: 'sales@xoultec.com',
+  sameAs: ['https://www.instagram.com/xoultec/'],
   contactPoint: [
     { '@type': 'ContactPoint', telephone: '+1-809-252-4007', contactType: 'sales', areaServed: 'DO', availableLanguage: ['es', 'en'] },
     { '@type': 'ContactPoint', telephone: '+1-913-413-6583', contactType: 'sales', areaServed: 'US', availableLanguage: ['es', 'en'] },
@@ -28,6 +30,7 @@ const website = {
   '@type': 'WebSite',
   name: 'XoulTec',
   url: SITE_URL,
+  publisher: { '@id': `${SITE_URL}/#organization` },
   inLanguage: ['es', 'en'],
 }
 

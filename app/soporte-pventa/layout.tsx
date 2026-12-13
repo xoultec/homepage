@@ -1,4 +1,6 @@
 import type { Metadata } from 'next'
+import { JsonLd } from '~/components/JsonLd'
+import { SOPORTE_FAQ } from './faq'
 
 // SEO/Open Graph for /soporte-pventa. The page is a Client Component (uses useLanguage),
 // so metadata lives in this server layout.
@@ -19,6 +21,22 @@ export const metadata: Metadata = {
   },
 }
 
+// FAQPage con las mismas preguntas que se ven en la página (en español, el idioma por defecto).
+const faqPage = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: SOPORTE_FAQ.map(([q, a]) => ({
+    '@type': 'Question',
+    name: q.es,
+    acceptedAnswer: { '@type': 'Answer', text: a.es },
+  })),
+}
+
 export default function SoportePVentaLayout({ children }: { children: React.ReactNode }) {
-  return children
+  return (
+    <>
+      <JsonLd data={faqPage} />
+      {children}
+    </>
+  )
 }

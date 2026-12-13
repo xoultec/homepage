@@ -20,7 +20,7 @@ export default function HomePage() {
           parte de arriba del hero (titular y bloque de calificaciones) debajo de la barra fija;
           con 40px queda igual que al abrir la página (Rubén, 21-nov-2026). */}
       <div id="inicio" className="scroll-mt-10">
-        <EcfLanding />
+        <EcfLanding variant="home" />
       </div>
 
       {/* Products */}
