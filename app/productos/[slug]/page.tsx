@@ -8,6 +8,7 @@ import { ProductHero } from '~/components/ProductHero'
 import { FeatureCard } from '~/components/FeatureCard'
 import { ScreenshotSection } from '~/components/ScreenshotSection'
 import { DashboardPreview } from '~/components/DashboardPreview'
+import { SupportGuarantee } from '~/components/SupportGuarantee'
 import { CustomerRatings } from '~/components/CustomerRatings'
 
 export default function ProductPage() {
@@ -45,6 +46,8 @@ export default function ProductPage() {
       </section>
 
       {product.slug === 'pventa' && <DashboardPreview />}
+
+      <SupportGuarantee variant="compact" />
 
       <CustomerRatings className="bg-white" />
 

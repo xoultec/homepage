@@ -48,6 +48,11 @@ ${productSummaries}
 ## Support hours
 - Application Support, Engineering and Gaming: Monday to Friday 8:00 AM-6:00 PM and Saturday 8:00 AM-2:00 PM, Dominican Republic time (UTC-4). Engineering is NOT 24/7.
 
+## Support guarantee (approved by the CEO)
+- "We respond in under 5 minutes, during support hours": Monday to Friday 8:00 AM-6:00 PM and Saturday 8:00 AM-2:00 PM, Dominican Republic time, by WhatsApp (+1 809 252-4007, https://wa.me/18092524007).
+- ALWAYS state it together with those hours. NEVER say 24/7, "always" or "at any time"; outside those hours the response comes when support reopens.
+- Mention it when someone asks about support, or has doubts or fears about switching systems.
+
 ## Hourly services (/servicios)
 - Remote tech support for businesses and individuals (PCs, printers, networks, internet, Windows, connection to their systems): US$50/hour, the same price in any country.
 - Gaming unit: gamer support for gaming PCs, consoles, controllers, drivers, lag and online connection, plus Steam/PlayStation Network/Xbox/Epic accounts: US$60/hour. Advice and sales of gear, games and accessories are quoted on WhatsApp. Custom game development is quoted per project.

@@ -181,6 +181,12 @@ export function SoportePVentaLanding() {
             'This page explains what the support included in your PVenta plan covers and what is offered as a separate service.',
           )}
         </p>
+        <p className="text-white font-semibold max-w-2xl mx-auto mt-4">
+          {t(
+            'Garantía de soporte: respondemos en menos de 5 minutos, en horario de soporte (lunes a viernes 8:00 a. m.–6:00 p. m. y sábados 8:00 a. m.–2:00 p. m., hora de República Dominicana), por WhatsApp.',
+            'Support guarantee: we respond in under 5 minutes, during support hours (Monday to Friday 8:00 a.m.–6:00 p.m. and Saturdays 8:00 a.m.–2:00 p.m., Dominican Republic time), by WhatsApp.',
+          )}
+        </p>
       </section>
 
       <div className="max-w-5xl mx-auto px-4 py-14 space-y-14">

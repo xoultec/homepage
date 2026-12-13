@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.42.0] - 2026-12-13
+- feat(soporte): garantía de soporte "Respondemos en menos de 5 minutos, en horario de soporte" (lunes a viernes 8:00 a. m.–6:00 p. m., sábados 8:00 a. m.–2:00 p. m., hora de República Dominicana, por WhatsApp) en la portada, en las páginas de producto, en la página de alcance del soporte de PVenta y en las respuestas del chat; siempre junto al horario.
+
 ## [1.41.1] - 2026-12-06
 - fix(ecf): se retira la oferta de homologación e-CF sin costo de la página de Facturación Electrónica y del chat; la tarjeta vuelve a decir que hacemos el trámite completo.
 
