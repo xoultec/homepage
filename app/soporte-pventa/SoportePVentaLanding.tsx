@@ -183,8 +183,8 @@ export function SoportePVentaLanding() {
         </p>
         <p className="text-white font-semibold max-w-2xl mx-auto mt-4">
           {t(
-            'Garantía de soporte: respondemos en menos de 5 minutos, en horario de soporte (lunes a viernes 8:00 a. m.–6:00 p. m. y sábados 8:00 a. m.–2:00 p. m., hora de República Dominicana), por WhatsApp.',
-            'Support guarantee: we respond in under 5 minutes, during support hours (Monday to Friday 8:00 a.m.–6:00 p.m. and Saturdays 8:00 a.m.–2:00 p.m., Dominican Republic time), by WhatsApp.',
+            'Garantía de soporte: respondemos en menos de 5 minutos, en horario de soporte (lunes a viernes 8:00 a. m.–6:00 p. m. y sábados 8:00 a. m.–2:00 p. m., hora de República Dominicana), por WhatsApp: RD (809) 252-4007 y USA (913) 413-6583.',
+            'Support guarantee: we respond in under 5 minutes, during support hours (Monday to Friday 8:00 a.m.–6:00 p.m. and Saturdays 8:00 a.m.–2:00 p.m., Dominican Republic time), by WhatsApp: DR (809) 252-4007 and USA (913) 413-6583.',
           )}
         </p>
       </section>

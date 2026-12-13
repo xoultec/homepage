@@ -49,7 +49,7 @@ ${productSummaries}
 - Application Support, Engineering and Gaming: Monday to Friday 8:00 AM-6:00 PM and Saturday 8:00 AM-2:00 PM, Dominican Republic time (UTC-4). Engineering is NOT 24/7.
 
 ## Support guarantee (approved by the CEO)
-- "We respond in under 5 minutes, during support hours": Monday to Friday 8:00 AM-6:00 PM and Saturday 8:00 AM-2:00 PM, Dominican Republic time, by WhatsApp (+1 809 252-4007, https://wa.me/18092524007).
+- "We respond in under 5 minutes, during support hours": Monday to Friday 8:00 AM-6:00 PM and Saturday 8:00 AM-2:00 PM, Dominican Republic time, by WhatsApp: Dominican Republic +1 809 252-4007 (https://wa.me/18092524007) or USA +1 913 413-6583 (https://wa.me/19134136583).
 - ALWAYS state it together with those hours. NEVER say 24/7, "always" or "at any time"; outside those hours the response comes when support reopens.
 - Mention it when someone asks about support, or has doubts or fears about switching systems.
 

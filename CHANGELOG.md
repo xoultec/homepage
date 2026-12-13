@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.42.1] - 2026-12-13
+- fix(soporte): la garantía de soporte muestra los dos WhatsApp, RD (809) 252-4007 y USA (913) 413-6583, en la portada, la página de soporte y el chat; la franja de la portada pasa debajo de los precios.
+
 ## [1.42.0] - 2026-12-13
 - feat(soporte): garantía de soporte "Respondemos en menos de 5 minutos, en horario de soporte" (lunes a viernes 8:00 a. m.–6:00 p. m., sábados 8:00 a. m.–2:00 p. m., hora de República Dominicana, por WhatsApp) en la portada, en las páginas de producto, en la página de alcance del soporte de PVenta y en las respuestas del chat; siempre junto al horario.
 
