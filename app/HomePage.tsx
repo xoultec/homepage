@@ -5,7 +5,6 @@ import { Database, Layers, ArrowRightLeft, Globe, Building2, Hexagon, Atom, Wind
 import * as icons from 'lucide-react'
 import { useLanguage } from '~/lib/i18n'
 import { ContactForm } from '~/components/ContactForm'
-import { SupportGuarantee } from '~/components/SupportGuarantee'
 import { MarketBadge } from '~/components/MarketBadge'
 import { products } from '~/lib/products'
 import { EcfLanding } from './facturacion-electronica/EcfLanding'
@@ -23,8 +22,6 @@ export default function HomePage() {
       <div id="inicio" className="scroll-mt-10">
         <EcfLanding />
       </div>
-
-      <SupportGuarantee />
 
       {/* Products */}
       <section id="productos" className="py-10 scroll-mt-16 bg-gray-50">

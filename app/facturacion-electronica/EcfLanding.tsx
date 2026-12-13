@@ -11,6 +11,7 @@ import { LeadForm } from '../ofertas/LeadForm'
 import { RatingsTicker } from '~/components/CustomerRatings'
 import { WA_RD, WA_USA, WA_RD_DISPLAY, WA_USA_DISPLAY, waLink } from '~/lib/contact'
 import { WhatsAppIcon } from '~/components/WhatsAppIcon'
+import { SupportGuarantee } from '~/components/SupportGuarantee'
 import { CheckoutButton } from '~/components/CheckoutButton'
 
 // Real, verifiable e-CF capabilities of PVenta (matches the ecf module: 9 doc
@@ -597,6 +598,8 @@ export function EcfLanding() {
             )}
           </p>
         </section>
+
+        <SupportGuarantee />
 
         {/* What the ERP includes */}
         <section>
