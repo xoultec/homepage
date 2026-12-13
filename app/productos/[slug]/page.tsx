@@ -85,6 +85,20 @@ export default function ProductPage() {
         </section>
       )}
 
+      {/* Enlaces internos con texto descriptivo (SEO, 13-dic-2026). */}
+      <nav aria-label={t('Otras soluciones de XoulTec', 'Other XoulTec solutions')} className="py-10 bg-gray-50">
+        <div className="max-w-4xl mx-auto px-4">
+          <h2 className="text-xl font-bold text-dark mb-4 text-center">{t('Otras soluciones de XoulTec', 'Other XoulTec solutions')}</h2>
+          <ul className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm">
+            {RELATED.filter(([href]) => href !== `/productos/${product.slug}`).map(([href, es, en]) => (
+              <li key={href}>
+                <Link href={href} className="text-primary font-semibold underline underline-offset-2 hover:opacity-80">{t(es, en)}</Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </nav>
+
       <section className="py-16 hero-gradient">
         <div className="max-w-4xl mx-auto px-4 text-center fade-in visible">
           <h2 className="text-3xl font-bold text-white mb-4">{t(product.ctaEs, product.ctaEn)}</h2>
@@ -99,3 +113,10 @@ export default function ProductPage() {
     </>
   )
 }
+
+const RELATED: [string, string, string][] = [
+  ['/facturacion-electronica', 'Facturación electrónica e-CF con PVenta', 'E-invoicing (e-CF) with PVenta'],
+  ['/productos/pventa', 'PVenta: sistema ERP de cotizaciones, ventas e inventario', 'PVenta: quotes, sales and inventory ERP'],
+  ['/nomina', 'Sistema de nómina para RD y Estados Unidos', 'Payroll system for the DR and the US'],
+  ['/servicios', 'Soporte técnico remoto', 'Remote tech support'],
+]

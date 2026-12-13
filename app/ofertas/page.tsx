@@ -5,7 +5,7 @@ import Link from 'next/link'
 import * as icons from 'lucide-react'
 import { Phone, MessageCircle } from 'lucide-react'
 import { useLanguage } from '~/lib/i18n'
-import { products } from '~/lib/products'
+import { products, productPath } from '~/lib/products'
 import { MarketBadge } from '~/components/MarketBadge'
 import { DmCta } from '~/components/DmCta'
 
@@ -52,7 +52,7 @@ export default function OfertasPage() {
               return (
                 <Link
                   key={product.slug}
-                  href={product.landingPath ?? `/productos/${product.slug}`}
+                  href={productPath(product)}
                   className="product-card block bg-white rounded-2xl p-5 shadow-sm"
                 >
                   <div className="flex items-center gap-3 mb-3">

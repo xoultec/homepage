@@ -1,11 +1,13 @@
 import type { Metadata } from 'next'
+import { JsonLd } from '~/components/JsonLd'
+import { SOPORTE_FAQ } from './faq'
 
 // SEO/Open Graph for /soporte-pventa. The page is a Client Component (uses useLanguage),
 // so metadata lives in this server layout.
 export const metadata: Metadata = {
   title: { absolute: 'Alcance del soporte de PVenta | XoulTec' },
   description:
-    'Qué cubre el soporte incluido en su plan de PVenta y qué se ofrece como servicio aparte: planes y precios, servicios adicionales, horario, canales de contacto, tiempos de respuesta y preguntas frecuentes.',
+    'Qué cubre el soporte de su plan PVenta y qué va aparte: planes y precios, servicios extra, horario, canales, tiempos de respuesta y preguntas frecuentes.',
   alternates: { canonical: '/soporte-pventa' },
   openGraph: {
     type: 'website',
@@ -19,6 +21,22 @@ export const metadata: Metadata = {
   },
 }
 
+// FAQPage con las mismas preguntas que se ven en la página (en español, el idioma por defecto).
+const faqPage = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: SOPORTE_FAQ.map(([q, a]) => ({
+    '@type': 'Question',
+    name: q.es,
+    acceptedAnswer: { '@type': 'Answer', text: a.es },
+  })),
+}
+
 export default function SoportePVentaLayout({ children }: { children: React.ReactNode }) {
-  return children
+  return (
+    <>
+      <JsonLd data={faqPage} />
+      {children}
+    </>
+  )
 }

@@ -9,7 +9,7 @@ export function Footer() {
   return (
     <footer className="footer-gradient text-gray-400 py-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid md:grid-cols-4 gap-8">
+        <div className="grid md:grid-cols-5 gap-8">
           <div className="md:col-span-2">
             <div className="flex items-center gap-2 mb-4">
               {/* Mismo PNG de marca que el Navbar. */}
@@ -37,10 +37,23 @@ export function Footer() {
               <li><Link href="/productos/eclinic" className="hover:text-white transition">eClinic</Link></li>
               <li><Link href="/productos/dental" className="hover:text-white transition">eClinic Dental</Link></li>
               <li><Link href="/productos/autoshop" className="hover:text-white transition">AutoShop Pro</Link></li>
-              <li><Link href="/productos/nomina" className="hover:text-white transition">{t('Nómina', 'Payroll')}</Link></li>
+              <li><Link href="/nomina" className="hover:text-white transition">{t('Nómina', 'Payroll')}</Link></li>
               <li><Link href="/productos/eloan" className="hover:text-white transition">eLoan</Link></li>
               <li><Link href="/productos/eduapp" className="hover:text-white transition">EduApp</Link></li>
               <li><Link href="/productos/fri" className="hover:text-white transition">FRI</Link></li>
+            </ul>
+          </div>
+
+          {/* Enlaces con texto descriptivo a las páginas clave (SEO, 13-dic-2026): el texto del
+              enlace le dice a Google de qué trata la página destino. */}
+          <div>
+            <h4 className="text-white font-semibold mb-4">{t('Soluciones', 'Solutions')}</h4>
+            <ul className="space-y-2 text-sm">
+              <li><Link href="/facturacion-electronica" className="hover:text-white transition">{t('Facturación electrónica e-CF', 'E-invoicing (e-CF)')}</Link></li>
+              <li><Link href="/productos/pventa" className="hover:text-white transition">{t('Sistema ERP PVenta', 'PVenta ERP system')}</Link></li>
+              <li><Link href="/nomina" className="hover:text-white transition">{t('Sistema de nómina RD y EE.UU.', 'DR and US payroll system')}</Link></li>
+              <li><Link href="/servicios" className="hover:text-white transition">{t('Soporte técnico remoto', 'Remote tech support')}</Link></li>
+              <li><Link href="/soporte-pventa" className="hover:text-white transition">{t('Planes y soporte de PVenta', 'PVenta plans and support')}</Link></li>
             </ul>
           </div>
 

@@ -6,7 +6,7 @@ import * as icons from 'lucide-react'
 import { useLanguage } from '~/lib/i18n'
 import { ContactForm } from '~/components/ContactForm'
 import { MarketBadge } from '~/components/MarketBadge'
-import { products } from '~/lib/products'
+import { products, productPath } from '~/lib/products'
 import { EcfLanding } from './facturacion-electronica/EcfLanding'
 
 export default function HomePage() {
@@ -20,7 +20,7 @@ export default function HomePage() {
           parte de arriba del hero (titular y bloque de calificaciones) debajo de la barra fija;
           con 40px queda igual que al abrir la página (Rubén, 21-nov-2026). */}
       <div id="inicio" className="scroll-mt-10">
-        <EcfLanding />
+        <EcfLanding variant="home" />
       </div>
 
       {/* Products */}
@@ -68,7 +68,7 @@ export default function HomePage() {
               if (isPVenta) {
                 return (
                   <div key={product.slug} className="product-card bg-white rounded-2xl p-6 shadow-md fade-in visible">
-                    <Link href={`/productos/${product.slug}`} className="block">{head}</Link>
+                    <Link href={productPath(product)} className="block">{head}</Link>
                     <div className="flex flex-wrap gap-2">
                       <a href="https://play.google.com/store/apps/details?id=sim.cliente.pventa" target="_blank" rel="noopener noreferrer" className="text-xs bg-gray-900 text-white px-2 py-1 rounded font-semibold hover:bg-gray-700 transition">▶ Google Play</a>
                       <a href="https://apps.apple.com/us/app/pventa-mobile/id6449156165" target="_blank" rel="noopener noreferrer" className="text-xs bg-gray-900 text-white px-2 py-1 rounded font-semibold hover:bg-gray-700 transition"> App Store</a>
@@ -78,7 +78,7 @@ export default function HomePage() {
               }
 
               return (
-                <Link key={product.slug} href={product.landingPath ?? `/productos/${product.slug}`} className="block">
+                <Link key={product.slug} href={productPath(product)} className="block">
                   <div className="product-card bg-white rounded-2xl p-6 shadow-md fade-in visible">
                     {head}
                     <div className="flex flex-wrap gap-2">

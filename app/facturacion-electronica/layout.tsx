@@ -7,7 +7,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   title: { absolute: 'Facturación Electrónica e-CF DGII | PVenta' },
   description:
-    'Cumple con la facturación electrónica obligatoria (Ley 32-23, e-CF). PVenta emite e-CF ante la DGII y maneja ventas, inventario y contabilidad en un solo sistema, sin pagar cuatro suscripciones.',
+    'Facturación electrónica obligatoria (Ley 32-23): PVenta emite sus e-CF ante la DGII y lleva ventas, inventario y contabilidad. Una suscripción, no cuatro.',
   alternates: { canonical: '/facturacion-electronica' },
   openGraph: {
     type: 'website',

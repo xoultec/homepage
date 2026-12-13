@@ -110,7 +110,7 @@ export const promos: Promo[] = [
     descEn: 'Multi-country payroll system. Automatic tax calculations, deductions and severance for DR and USA.',
     ctaEs: 'Conocer mas',
     ctaEn: 'Learn more',
-    url: '/productos/nomina',
+    url: '/nomina',
     market: 'both',
     excludeApps: ['nomina'],
     priority: 7,

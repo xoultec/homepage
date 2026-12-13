@@ -6,7 +6,8 @@ import { SITE_URL } from '~/lib/site'
 type Params = Promise<{ slug: string }>
 
 export function generateStaticParams() {
-  return products.map((p) => ({ slug: p.slug }))
+  // Los productos con landing no se generan aquí: next.config los redirige a su landing.
+  return products.filter((p) => !p.landingPath).map((p) => ({ slug: p.slug }))
 }
 
 // La página del producto es un Client Component, así que los meta* del catálogo se
@@ -42,12 +43,16 @@ export default async function ProductLayout({ children, params }: { children: Re
           data={{
             '@context': 'https://schema.org',
             '@type': 'SoftwareApplication',
-            name: product.name,
+            // Con el acento: "eClinic Dental" y "PVenta ERP". Solo con `name`, la ficha dental
+            // se llamaba "eClinic", igual que el producto eClinic.
+            name: [product.name, product.nameAccent].filter(Boolean).join(' '),
             description: product.metaDescEs,
             url: `${SITE_URL}/productos/${product.slug}`,
             applicationCategory: 'BusinessApplication',
             operatingSystem: 'Web',
-            publisher: { '@type': 'Organization', name: 'XoulTec', url: SITE_URL },
+            inLanguage: 'es',
+            // Mismo @id que la Organization de la portada: Google enlaza las dos.
+            publisher: { '@type': 'Organization', '@id': `${SITE_URL}/#organization`, name: 'XoulTec', url: SITE_URL },
           }}
         />
       )}
