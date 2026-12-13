@@ -37,7 +37,7 @@ export function Footer() {
               <li><Link href="/productos/eclinic" className="hover:text-white transition">eClinic</Link></li>
               <li><Link href="/productos/dental" className="hover:text-white transition">eClinic Dental</Link></li>
               <li><Link href="/productos/autoshop" className="hover:text-white transition">AutoShop Pro</Link></li>
-              <li><Link href="/productos/nomina" className="hover:text-white transition">{t('Nómina', 'Payroll')}</Link></li>
+              <li><Link href="/nomina" className="hover:text-white transition">{t('Nómina', 'Payroll')}</Link></li>
               <li><Link href="/productos/eloan" className="hover:text-white transition">eLoan</Link></li>
               <li><Link href="/productos/eduapp" className="hover:text-white transition">EduApp</Link></li>
               <li><Link href="/productos/fri" className="hover:text-white transition">FRI</Link></li>

@@ -90,7 +90,7 @@ export default function ProductPage() {
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl font-bold text-dark mb-4 text-center">{t('Otras soluciones de XoulTec', 'Other XoulTec solutions')}</h2>
           <ul className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm">
-            {RELATED.filter(([href]) => href !== `/productos/${product.slug}` && !(product.slug === 'nomina' && href === '/nomina')).map(([href, es, en]) => (
+            {RELATED.filter(([href]) => href !== `/productos/${product.slug}`).map(([href, es, en]) => (
               <li key={href}>
                 <Link href={href} className="text-primary font-semibold underline underline-offset-2 hover:opacity-80">{t(es, en)}</Link>
               </li>

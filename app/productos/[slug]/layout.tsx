@@ -6,7 +6,8 @@ import { SITE_URL } from '~/lib/site'
 type Params = Promise<{ slug: string }>
 
 export function generateStaticParams() {
-  return products.map((p) => ({ slug: p.slug }))
+  // Los productos con landing no se generan aquí: next.config los redirige a su landing.
+  return products.filter((p) => !p.landingPath).map((p) => ({ slug: p.slug }))
 }
 
 // La página del producto es un Client Component, así que los meta* del catálogo se

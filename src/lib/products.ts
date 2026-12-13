@@ -347,6 +347,14 @@ export const products: Product[] = [
   },
 ]
 
+// La URL pública de un producto: su landing si tiene (Nómina → /nomina) o /productos/[slug].
+// Un producto con landing NO tiene página /productos/[slug]: next.config la redirige 301 a la
+// landing (una sola página por producto, SEO 13-dic-2026). Todo enlace, el sitemap y el chat
+// usan esto.
+export function productPath(p: Product): string {
+  return p.landingPath ?? `/productos/${p.slug}`
+}
+
 export function getProduct(slug: string): Product | undefined {
   return products.find(p => p.slug === slug)
 }

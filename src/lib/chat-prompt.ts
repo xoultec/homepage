@@ -1,4 +1,4 @@
-import { products } from '~/lib/products'
+import { products, productPath } from '~/lib/products'
 
 export function buildSystemPrompt(userLang: 'es' | 'en'): string {
   // Solo el idioma de la página. Con español E inglés el prompt pasaba de 13 mil tokens, y el
@@ -12,7 +12,7 @@ export function buildSystemPrompt(userLang: 'es' | 'en'): string {
       `  - ${es ? f.titleEs : f.titleEn}: ${es ? f.descEs : f.descEn}`
     ).join('\n')
 
-    return `## ${p.name}${p.nameAccent ? ' ' + p.nameAccent : ''} (/productos/${p.slug})
+    return `## ${p.name}${p.nameAccent ? ' ' + p.nameAccent : ''} (${productPath(p)})
 - Market: ${market}
 - ${es ? p.descEs : p.descEn}
 - Features:
