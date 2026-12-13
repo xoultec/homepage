@@ -5,7 +5,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   title: { absolute: 'Nómina RD + USA | XoulTec' },
   description:
-    'Procesa tu nómina en República Dominicana y Estados Unidos desde un solo sistema. Cálculo automático de ISR, TSS e INFOTEP, liquidaciones, deducciones y multi-moneda (DOP/USD). US$4 por empleado, sin cuota base.',
+    'Nómina de RD y EE.UU. en un solo sistema: ISR, TSS e INFOTEP automáticos, liquidaciones, deducciones y DOP/USD. US$4 por empleado, sin cuota base.',
   alternates: { canonical: '/nomina' },
   openGraph: {
     type: 'website',

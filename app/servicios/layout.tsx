@@ -5,7 +5,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   title: { absolute: 'Soporte técnico remoto y Videojuegos | XoulTec' },
   description:
-    'Soporte técnico remoto para empresas y personas, y soporte para PC gamer y consolas. Pago por hora por adelantado, con autorización expresa del cliente. Lunes a viernes 8:00 a.m.–6:00 p.m. y sábados 8:00 a.m.–2:00 p.m. (hora RD).',
+    'Soporte remoto a empresas, personas, PC gamer y consolas. Hora pagada por adelantado, con su autorización. L–V 8 a. m.–6 p. m., sáb 8 a. m.–2 p. m. (RD).',
   alternates: { canonical: '/servicios' },
   openGraph: {
     type: 'website',

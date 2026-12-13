@@ -7,7 +7,7 @@ import { SOPORTE_FAQ } from './faq'
 export const metadata: Metadata = {
   title: { absolute: 'Alcance del soporte de PVenta | XoulTec' },
   description:
-    'Qué cubre el soporte incluido en su plan de PVenta y qué se ofrece como servicio aparte: planes y precios, servicios adicionales, horario, canales de contacto, tiempos de respuesta y preguntas frecuentes.',
+    'Qué cubre el soporte de su plan PVenta y qué va aparte: planes y precios, servicios extra, horario, canales, tiempos de respuesta y preguntas frecuentes.',
   alternates: { canonical: '/soporte-pventa' },
   openGraph: {
     type: 'website',

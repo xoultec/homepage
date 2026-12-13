@@ -6,6 +6,7 @@
 - feat(seo): datos estructurados: Organization con @id y sameAs, WebSite y SoftwareApplication enlazados a ella, FAQPage en /soporte-pventa desde la misma lista que se ve en la página
 - fix(seo): el SoftwareApplication de la página dental se llamaba "eClinic", igual que el producto eClinic; ahora "eClinic Dental" (y "PVenta ERP")
 - feat(seo): títulos y descripciones de eLoan y de eClinic Dental (periodontograma); la tarjeta "Examen Periodontal" pasa a "Periodontograma"
+- feat(seo): descripciones de /facturacion-electronica, /nomina, /servicios y /soporte-pventa recortadas a 155 caracteres o menos, para que Google no las corte
 
 ## [1.42.1] - 2026-12-13
 - fix(soporte): la garantía de soporte muestra los dos WhatsApp, RD (809) 252-4007 y USA (913) 413-6583, en la portada, la página de soporte y el chat; la franja de la portada pasa debajo de los precios.
