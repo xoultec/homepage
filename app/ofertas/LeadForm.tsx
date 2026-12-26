@@ -29,6 +29,10 @@ interface LeadFormProps {
   // referral can be credited to the seller. Empty on non-referral pages.
   referrerRnc?: string
   referrerUser?: string
+  // Código del programa de referidos (/r?c=<codigo>); PVenta acredita al referidor.
+  referrerCode?: string
+  // Oculta el selector de producto (p. ej. en /r, donde el producto ya es PVenta).
+  hideProducto?: boolean
 }
 
 export function LeadForm({
@@ -42,6 +46,8 @@ export function LeadForm({
   ctaEn = 'Get my discount',
   referrerRnc = '',
   referrerUser = '',
+  referrerCode = '',
+  hideProducto = false,
 }: LeadFormProps = {}) {
   const { t, lang } = useLanguage()
   const [form, setForm] = useState<FormState>({
@@ -73,7 +79,7 @@ export function LeadForm({
       const res = await fetch('/api/leads', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ ...form, source, lang, referrerRnc, referrerUser }),
+        body: JSON.stringify({ ...form, source, lang, referrerRnc, referrerUser, referrerCode }),
       })
       const data = await res.json().catch(() => ({}))
       if (res.ok && data.codigo) {
@@ -144,6 +150,7 @@ export function LeadForm({
         placeholder={t('Empresa', 'Company')}
         className="w-full px-3 py-2 rounded-lg border border-gray-300 text-sm focus:border-secondary focus:outline-none"
       />
+      {!hideProducto && (
       <select
         value={form.productoInteres}
         onChange={set('productoInteres')}
@@ -157,6 +164,7 @@ export function LeadForm({
           </option>
         ))}
       </select>
+      )}
       {status === 'error' && <p className="text-red-600 text-xs">{errMsg}</p>}
       <button
         type="submit"
