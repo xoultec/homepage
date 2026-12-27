@@ -1,11 +1,12 @@
 'use client'
 
-import { useState } from 'react'
-import { Check, Copy, Share2 } from 'lucide-react'
+import { useEffect, useState } from 'react'
+import QRCode from 'qrcode'
+import { Check, Copy, Download, Share2 } from 'lucide-react'
 import { useLanguage } from '~/lib/i18n'
 
 // Programa de referidos: cualquiera se registra, recibe su enlace /r?c=<codigo> y
-// comparte. No hay librería de QR en el proyecto: se muestra solo el enlace.
+// comparte. Se muestra el enlace y su código QR.
 export default function ReferidosPage() {
   const { t } = useLanguage()
   const [form, setForm] = useState({ nombre: '', cedula: '', whatsapp: '', email: '' })
@@ -13,6 +14,22 @@ export default function ReferidosPage() {
   const [link, setLink] = useState('')
   const [errMsg, setErrMsg] = useState('')
   const [copied, setCopied] = useState(false)
+  const [qr, setQr] = useState('')
+
+  useEffect(() => {
+    if (!link) return
+    let cancelled = false
+    QRCode.toDataURL(link, { margin: 1, width: 320, color: { dark: '#0f172a', light: '#ffffff' } })
+      .then(url => {
+        if (!cancelled) setQr(url)
+      })
+      .catch(() => {
+        if (!cancelled) setQr('')
+      })
+    return () => {
+      cancelled = true
+    }
+  }, [link])
 
   const set = (k: keyof typeof form) => (e: React.ChangeEvent<HTMLInputElement>) =>
     setForm(prev => ({ ...prev, [k]: e.target.value }))
@@ -139,6 +156,20 @@ export default function ReferidosPage() {
           <section className="bg-white rounded-2xl p-6 shadow-md text-center space-y-3">
             <h2 className="font-bold text-xl text-dark">{t('¡Listo! 🎉 Este es tu enlace', 'All set! 🎉 This is your link')}</h2>
             <p className="text-secondary font-semibold break-all select-all bg-secondary/10 rounded-xl py-3 px-2 text-sm">{link}</p>
+            {qr && (
+              <div className="space-y-2">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={qr} alt={t('Código QR de tu enlace', 'QR code of your link')} className="w-56 h-56 mx-auto rounded-xl border border-gray-200" />
+                <a
+                  href={qr}
+                  download="qr-referidos-xoultec.png"
+                  className="inline-flex items-center justify-center gap-2 text-sm text-secondary font-semibold hover:underline"
+                >
+                  <Download className="w-4 h-4" />
+                  {t('Descargar QR', 'Download QR')}
+                </a>
+              </div>
+            )}
             <div className="flex gap-2">
               <button
                 onClick={copy}

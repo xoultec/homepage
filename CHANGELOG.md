@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.44.0] - 2026-12-27
+- feat(referidos): página /referidos para registrarse como referidor sin cuenta y obtener su enlace personal con QR; /r guarda el código del referidor en el lead
+
 ## [1.43.0] - 2026-12-13
 - feat(seo): la portada deja de repetir entera la página de facturación electrónica; conserva el hero, la franja y el formulario, y en lugar de las secciones de fondo muestra "Conozca más" con enlaces descriptivos a e-CF, PVenta, nómina y soporte remoto
 - feat(seo): columna "Soluciones" en el pie y bloque "Otras soluciones de XoulTec" en cada página de producto, con enlaces descriptivos
