@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.45.0] - 2026-12-28
+- feat(referidos): enlace "Referidos" en el menú (escritorio y móvil)
+
 ## [1.44.0] - 2026-12-27
 - feat(referidos): página /referidos para registrarse como referidor sin cuenta y obtener su enlace personal con QR; /r guarda el código del referidor en el lead
 
