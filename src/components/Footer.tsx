@@ -77,6 +77,9 @@ export function Footer() {
             <Link href="/soporte-pventa" className="hover:text-white transition">
               {t('Alcance del soporte de PVenta', 'PVenta support scope')}
             </Link>
+            <Link href="/referidos" className="hover:text-white transition">
+              {t('Programa de referidos', 'Referral program')}
+            </Link>
           </p>
           <p>
             {t(

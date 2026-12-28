@@ -28,16 +28,18 @@ const IG_DM = 'https://ig.me/m/xoultec'
 export function DmCta({
   referrerUser = '',
   referrerRnc = '',
+  referrerCode = '',
   offer = false,
 }: {
   referrerUser?: string
   referrerRnc?: string
+  referrerCode?: string
   offer?: boolean
 }) {
   const { t } = useLanguage()
   const [copied, setCopied] = useState(false)
 
-  const ref = (referrerUser || referrerRnc).trim()
+  const ref = (referrerUser || referrerRnc || referrerCode).trim()
 
   const message = offer
     ? ref
@@ -70,6 +72,7 @@ export function DmCta({
         channel,
         referrer: ref || 'directo',
         referrerRnc: referrerRnc || 'ninguno',
+        referrerCode: referrerCode || 'ninguno',
       })
     } catch {
       /* la analítica nunca debe estorbar el contacto */
